@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Flask Backend",
+      "type": "shell",
+      "command": "${workspaceFolder}/venv/Scripts/python",
+      "args": ["backend/run.py"],
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Run Vite Frontend",
+      "type": "shell",
+      "command": "npm",
+      "args": ["run", "dev"],
+      "options": {
+        "cwd": "${workspaceFolder}/frontend",
+        "env": {
+          "NODE_OPTIONS": "--use-openssl-ca"
+        }
+      },
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}
+
